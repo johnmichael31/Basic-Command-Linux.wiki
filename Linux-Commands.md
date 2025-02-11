@@ -4,7 +4,7 @@ Here's a structured **Lab Activity** version of your Linux commands exercise:
 
 # **Linux Commands Lab Activity**  
 📌 **Lab Title:** Introduction to Basic Linux Commands  
-📌 **Course:** DIT 
+📌 **Course:** BECT
 
 ---
 
